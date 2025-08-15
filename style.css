@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+#image {
+    width: 10vw;
+    border-radius: 50%;
+}
+
+#header {
+    background-color: saddlebrown;
+    height: 25vh;
+    display: flex;
+}
+
+#navigation {
+    margin-top: 12vh;
+    margin-left: 10vw;
+    height: 5vh;
+    width: 50vw;
+    /* background-color: azure; */
+    gap: 8vw;
+    display: flex;
+}
+
+#image-container {
+    margin-top: 1.5vh;
+    margin-left: 3vw;
+}
+
+a {
+    color: antiquewhite;
+}
+
+#button {
+    margin-top: 9vh;
+    margin-left: 10vw;
+}
+
+#button button {
+    background-color: burlywood;
+    height: 7vh;
+    width: 10vw;
+    border-radius: 20px;
+    cursor: pointer;
+    
+}
+
+#button button:hover {
+    background-color: bisque;
+}
+
+
